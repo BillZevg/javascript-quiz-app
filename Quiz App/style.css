@@ -1,0 +1,73 @@
+body {
+  display: flex; /* Ενεργοποιεί το Flexbox */
+  justify-content: center; /* Κεντράρει οριζόντια */
+  align-items: center; /* Κεντράρει κάθετα */
+  min-height: 100vh; /* Λέει στο body να πιάνει όλο το ύψος της οθόνης */
+  margin: 0; /* Αφαιρεί τα κενά γύρω-γύρω */
+  background-color: #f0f2f5; /* Ένα απαλό γκρι/μπλε φόντο */
+}
+
+.quiz-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%; /* Πιάσε το 90% της οθόνης αν είναι μικρή */
+  max-width: 400px; /* Αλλά μην γίνεις ποτέ μεγαλύτερο από 400px */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#questions {
+  color: #333;
+  font-size: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#answer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+  background-color: cadetblue;
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: cornflowerblue;
+}
+
+.next-button {
+  background-color: darkslateblue;
+  color: white;
+  margin-top: 40px; /* Δίνει αέρα ανάμεσα στις απαντήσεις και το κουμπί */
+  width: 100%; /* Το κάνει να πιάνει όλο το πλάτος, όπως οι απαντήσεις */
+  padding: 12px; /* Το κάνει λίγο πιο "παχύ" για να φαίνεται πιο σημαντικό */
+  border: none; /* Αφαιρεί το κλασικό περίγραμμα των windows */
+  font-weight: bold; /* Κάνει τα γράμματα πιο έντονα */
+}
+
+button:disabled {
+  cursor: not-allowed; /* Το ποντίκι γίνεται το σήμα της απαγόρευσης */
+  opacity: 0.8; /* Γίνεται ελαφρώς πιο αχνό */
+  color: white; /* Για να διαβάζεται το κείμενο πάνω στο κόκκινο/πράσινο */
+}
+
+.next-button:hover {
+  background-color: #3f3b8c; /* Μια ελαφρώς διαφορετική απόχρωση */
+  transform: translateY(
+    -2px
+  ); /* Μια μικρή κίνηση προς τα πάνω, δίνει αίσθηση "κλικ" */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.next-button:active {
+  transform: translateY(0); /* Επιστρέφει στη θέση του όταν το πατάς */
+}
